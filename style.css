@@ -1,0 +1,13 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',system-ui,sans-serif}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f1f5f9;padding:20px}
+.calculator{width:100%;max-width:340px;background:white;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.12);overflow:hidden}
+.display{background:linear-gradient(135deg,#2563eb,#7c3aed);color:white;padding:28px 20px;text-align:right;min-height:110px;display:flex;flex-direction:column;justify-content:flex-end}
+#history{min-height:20px;font-size:14px;opacity:.75;word-break:break-all}
+#output{font-size:42px;font-weight:700;line-height:1;word-break:break-all}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:16px;background:#f8fafc}
+.key{border:none;padding:18px 0;font-size:20px;border-radius:12px;cursor:pointer;background:white;box-shadow:0 2px 6px rgba(0,0,0,.06);transition:transform .12s,box-shadow .12s}
+.key:active{transform:scale(.93)}
+.key.op{background:#eef2ff;color:#2563eb;font-weight:600}
+.key.equals{background:linear-gradient(135deg,#2563eb,#7c3aed);color:white;grid-column:span 2;font-weight:700}
+.key.clear{background:#fee2e2;color:#dc2626;font-weight:600}
+.key.zero{grid-column:span 1}
