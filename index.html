@@ -2,38 +2,52 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calculator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curve — scientific calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="calculator">
-  <div class="display">
-    <div id="history"></div>
-    <div id="output">0</div>
+<nav><a class="logo" href="#top">Curve</a><a href="#calc">Calculator</a><a href="#tour">Presentation</a></nav>
+
+<header id="top">
+  <div>
+    <h1>Math that moves with you.</h1>
+    <p>A scientific calculator that runs in your browser, with trigonometry, logs, powers and a history you can tap.</p>
+    <a class="cta" href="#calc">Start calculating</a>
   </div>
-  <div class="keys">
-    <button class="key clear" data-action="clear">C</button>
-    <button class="key" data-action="back">⌫</button>
-    <button class="key op" data-value="%">%</button>
-    <button class="key op" data-value="/">÷</button>
-    <button class="key num" data-value="7">7</button>
-    <button class="key num" data-value="8">8</button>
-    <button class="key num" data-value="9">9</button>
-    <button class="key op" data-value="*">×</button>
-    <button class="key num" data-value="4">4</button>
-    <button class="key num" data-value="5">5</button>
-    <button class="key num" data-value="6">6</button>
-    <button class="key op" data-value="-">−</button>
-    <button class="key num" data-value="1">1</button>
-    <button class="key num" data-value="2">2</button>
-    <button class="key num" data-value="3">3</button>
-    <button class="key op" data-value="+">+</button>
-    <button class="key num zero" data-value="0">0</button>
-    <button class="key num" data-value=".">.</button>
-    <button class="key equals" data-action="equals">=</button>
+  <svg class="wave" viewBox="0 0 400 200" aria-hidden="true">
+    <path class="axis" d="M0 100H400M200 0V200"/>
+    <path class="curve" d="M0 100Q50 -20 100 100T200 100T300 100T400 100"/>
+  </svg>
+</header>
+
+<main id="calc">
+  <div class="calculator">
+    <div class="display" aria-live="polite">
+      <button id="mode" title="Switch angle unit">DEG</button>
+      <div id="history"></div>
+      <div id="output">0</div>
+    </div>
+    <div class="keys" id="keys"></div>
   </div>
-</div>
+  <aside>
+    <h2>History</h2>
+    <ul id="log"></ul>
+    <p id="empty">Your answers appear here. Tap one to use it again.</p>
+  </aside>
+</main>
+
+<section id="tour">
+  <h2>See what it can do</h2>
+  <div class="deck">
+    <article class="slide on"><h3>Angles, your way</h3><p>Switch between degrees and radians. sin(30) gives 0.5 in degree mode.</p></article>
+    <article class="slide"><h3>Powers and roots</h3><p>Try 2^10, √(144) or 5!</p></article>
+    <article class="slide"><h3>Type instead of tap</h3><p>Use your keyboard: Enter solves, Backspace deletes, Esc clears.</p></article>
+    <article class="slide"><h3>Write it like on paper</h3><p>2π and 3(4+1) work, and missing closing brackets are added for you.</p></article>
+  </div>
+  <div class="controls"><button id="prev">Previous</button><span id="count">1 of 4</span><button id="next">Next</button></div>
+</section>
 <script src="script.js"></script>
 </body>
 </html>

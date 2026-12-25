@@ -1,18 +1,16 @@
-# Calculator Website
+# Curve: Scientific Calculator
 
-Responsive calculator built with HTML, CSS, and JavaScript.
+Landing page, scientific calculator and short presentation in HTML, CSS and vanilla JS.
 
 ## Features
-- Basic operations: + − × ÷ %, decimal
-- Keyboard support (numbers, Enter/=, Backspace, Esc)
-- History display
-- Responsive, accessible
+- + − × ÷ %, decimals, brackets
+- sin, cos, tan (DEG/RAD), ln, log, √, powers, factorial, π, e
+- Tappable history, keyboard support (Enter, Backspace, Esc)
+- Animations that respect reduced-motion settings
+- Presentation slides (use the buttons or arrow keys)
 
 ## Run
-Open `index.html` in your browser — no build needed.
+Open `index.html` in your browser. No build needed.
 
 ## Deploy
 Push to GitHub and enable Pages, or drag the folder to Netlify/Vercel.
-
-## Tech
-HTML, CSS (Grid), Vanilla JS
